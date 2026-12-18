@@ -2,6 +2,8 @@
 
 I build AI applications and cloud backends, with a focus on retrieval-augmented generation, evaluation, and serverless workflows.
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/abhisingh492/)
+
 ## Featured projects
 
 - [Donna](https://github.com/Abhisingh492/donna-pa) is my AI personal assistant and interactive portfolio. It answers questions about my background and projects using Gemini embeddings and pgvector.
